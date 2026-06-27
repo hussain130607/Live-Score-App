@@ -28,7 +28,7 @@ Collection: `football` — each document is one match:
 
 ```
 lib/
-  models/football_match.dart      # FootballMatch model (fromJson / toJson)
+  models/football_match.dart      # FootballMatch model
   screens/sign_in_screen.dart     # Email/password sign in
   screens/sign_up_screen.dart     # Email/password sign up
   screens/home_screen.dart        # Real-time list of matches
