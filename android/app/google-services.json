@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076662374165",
+    "project_id": "live-score-app-7f0c6",
+    "storage_bucket": "live-score-app-7f0c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076662374165:android:4e364d5d62dbd72b23a31c",
+        "android_client_info": {
+          "package_name": "com.ostad.firebase_live_score_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWEaJXHpMziSjm7ztNJ5rEV2KURDhk1bg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
